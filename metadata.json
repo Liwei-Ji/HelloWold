@@ -1,0 +1,5 @@
+{
+  "name": "Cinematic Plane Window",
+  "description": "A deeply immersive, scrolling animation simulating a view from an airplane window using GSAP and React.",
+  "requestFramePermissions": []
+}
